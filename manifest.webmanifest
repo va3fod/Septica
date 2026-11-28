@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Șeptică",
+  "short_name": "Șeptică",
+  "description": "The Romanian card game where 7s cut everything. Play vs the AI offline, or online with friends. By Val, VA3FOD.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a1d14",
+  "theme_color": "#0a1d14",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

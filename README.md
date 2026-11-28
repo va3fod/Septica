@@ -9,6 +9,9 @@ More apps by Val: [Val apps hub](https://va3fod.github.io/)
 ## Features
 
 - **2-player** and **4-player teams** versus AI
+- **Install as an app** (new in v2.1): add it to your home screen; single-player then works without internet
+- **Your stats vs the AI** (new in v2.1): wins, losses, win rate, streaks, points per deal, Piele sweeps, 10s and Aces taken
+- **Quick reactions online** (new in v2.1): 🍺 😂 👍
 - **Play online** (new in v2.0): 2 players, or 4 players with 2, 3, or 4 humans — the AI fills any empty seat
 - **Easy**, **Medium**, and **Hard** AI
 - **English** and **Romanian**
@@ -23,9 +26,8 @@ More apps by Val: [Val apps hub](https://va3fod.github.io/)
 ## How to play
 
 - Open the game in your browser: [https://va3fod.github.io/Septica/](https://va3fod.github.io/Septica/)
-- Or download [`index.html`](./index.html) and open it locally — no install, and no internet needed after that.
-
-A copy of the v2.0 build is also attached to the [v2.0 release](https://github.com/va3fod/Septica/releases/tag/v2.0) as `Septica_v2.0.html`.
+- **Install it as an app:** on Android (Chrome), open the link and tap **Install app** (or menu ⋮ → **Add to Home screen**). On iPhone/iPad (Safari), tap **Share → Add to Home Screen**. On a computer (Chrome/Edge), click the install icon in the address bar. It then opens full-screen and single-player works offline. Updates arrive automatically the next time you open it with internet.
+- Or download the single file `Septica_v2.1.html` from the [v2.1 release](https://github.com/va3fod/Septica/releases/tag/v2.1) and open it locally — no install, and no internet needed after that.
 
 ## Screenshots
 
@@ -55,6 +57,17 @@ Piele — taking every card in the deal:
 - If an opponent just cut and you can cut again, you may **Continue** (play another cutting card) or **Stop** and let them take the trick.
 - **10s and Aces** are the point cards (1 point each). There are 8 points in a deal.
 - The player or team with more points wins the deal. First to the match target wins the match.
+
+## What's new in v2.1
+
+- **Install as an app.** The game can be added to your home screen (Android, iPhone, Windows, Mac). It opens like an app, without the browser bar, and single-player works with no internet at all. Online play still needs internet.
+- **Stats.** A new **Stats** screen (on the start screen and in the menu) keeps your results against the AI on your own device: matches won and lost by mode (1v1 or 2v2) and difficulty, win rate, current and best winning streak, points per deal, Piele sweeps, and the 10s and Aces you took. **Reset stats** clears them (tap twice). Online games are not counted, and nothing leaves your device.
+- **Quick reactions online.** During an online game, tap 🍺, 😂 or 👍 and it pops up over your seat for everyone at the table.
+- **How to play** now also covers points and Piele, 4-player teams, reactions and installing, in English and Romanian.
+
+![Stats screen on a phone](screenshots/stats.png)
+
+![Quick reactions during an online game](screenshots/online-reactions.png)
 
 ## What's new in v2.0 — play online
 
@@ -90,6 +103,6 @@ Made by Val, VA3FOD.
 
 ## Source and rights
 
-The source code for this game is not published. This repository contains only the protected v2.0 build and this README. All rights reserved.
+The source code for this game is not published. This repository contains only the protected v2.1 build (`index.html`, plus the app manifest, service worker and icons that make it installable), the screenshots and this README. All rights reserved.
 
 Online play uses [PeerJS](https://github.com/peers/peerjs) v1.5.5 (MIT License, © Michelle Bu and Eric Zhang), included unmodified inside the game file.
