@@ -27,7 +27,7 @@ More apps by Val: [Val apps hub](https://va3fod.github.io/)
 
 - Open the game in your browser: [https://va3fod.github.io/Septica/](https://va3fod.github.io/Septica/)
 - **Install it as an app:** on Android (Chrome), open the link and tap **Install app** (or menu ⋮ → **Add to Home screen**). On iPhone/iPad (Safari), tap **Share → Add to Home Screen**. On a computer (Chrome/Edge), click the install icon in the address bar. It then opens full-screen and single-player works offline. Updates arrive automatically the next time you open it with internet.
-- Or download the single file `Septica_v2.1.html` from the [v2.1 release](https://github.com/va3fod/Septica/releases/tag/v2.1) and open it locally — no install, and no internet needed after that.
+- Or download the single file `Septica_v2.2.html` from the [v2.2 release](https://github.com/va3fod/Septica/releases/tag/v2.2) and open it locally — no install, and no internet needed after that.
 
 ## Screenshots
 
@@ -57,6 +57,10 @@ Piele — taking every card in the deal:
 - If an opponent just cut and you can cut again, you may **Continue** (play another cutting card) or **Stop** and let them take the trick.
 - **10s and Aces** are the point cards (1 point each). There are 8 points in a deal.
 - The player or team with more points wins the deal. First to the match target wins the match.
+
+## What's new in v2.2
+
+- The **Normal / Fast** game-speed setting is gone. The game always plays at the normal pace. AI strength is still Easy / Medium / Hard, and that is the only difficulty control.
 
 ## What's new in v2.1
 
@@ -103,6 +107,6 @@ Made by Val, VA3FOD.
 
 ## Source and rights
 
-The source code for this game is not published. This repository contains only the protected v2.1 build (`index.html`, plus the app manifest, service worker and icons that make it installable), the screenshots and this README. All rights reserved.
+The source code for this game is not published. This repository contains only the protected v2.2 build (`index.html`, plus the app manifest, service worker and icons that make it installable), the screenshots and this README. All rights reserved.
 
 Online play uses [PeerJS](https://github.com/peers/peerjs) v1.5.5 (MIT License, © Michelle Bu and Eric Zhang), included unmodified inside the game file.

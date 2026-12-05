@@ -3,7 +3,7 @@
    cache fallback when offline. Icons/manifest are cache-first. A new build changes CACHE, which
    installs a fresh copy, activates at once and deletes the old cache. */
 'use strict';
-var CACHE = 'septica-v2.1-582d4bf94a';
+var CACHE = 'septica-v2.2-9a01e295a5';
 var ASSETS = ['./manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 var PAGE_TIMEOUT_MS = 4000;
 
