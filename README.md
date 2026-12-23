@@ -14,6 +14,7 @@ More apps by Val: [Val apps hub](https://va3fod.github.io/)
 - **Quick reactions online** (new in v2.1): 🍺 😂 👍
 - **Play online** (new in v2.0): 2 players, or 4 players with 2, 3, or 4 humans — the AI fills any empty seat
 - **Easy**, **Medium**, and **Hard** AI
+- **Last round info on/off** (new in v2.4): a switch in the menu, **Show last round info** / **Arată info tura anterioară**, hides the previous-round summary for harder, real-table memory play
 - **AI personalities** (new in v2.3): each AI player has its own character — 🔥 Bold, 🦊 Trapper, 🤝 Team or 🃏 Cheeky — with its own style and short reactions, all playing stronger from Easy to Hard
 - **English** and **Romanian**
 - Rename yourself
@@ -28,7 +29,7 @@ More apps by Val: [Val apps hub](https://va3fod.github.io/)
 
 - Open the game in your browser: [https://va3fod.github.io/Septica/](https://va3fod.github.io/Septica/)
 - **Install it as an app:** on Android (Chrome), open the link and tap **Install app** (or menu ⋮ → **Add to Home screen**). On iPhone/iPad (Safari), tap **Share → Add to Home Screen**. On a computer (Chrome/Edge), click the install icon in the address bar. It then opens full-screen and single-player works offline. Updates arrive automatically the next time you open it with internet.
-- Or download the single file `Septica_v2.3.html` from the [v2.3 release](https://github.com/va3fod/Septica/releases/tag/v2.3) and open it locally — no install, and no internet needed after that.
+- Or download the single file `Septica_v2.4.html` from the [v2.4 release](https://github.com/va3fod/Septica/releases/tag/v2.4) and open it locally — no install, and no internet needed after that.
 
 ## Screenshots
 
@@ -58,6 +59,12 @@ Piele — taking every card in the deal:
 - If an opponent just cut and you can cut again, you may **Continue** (play another cutting card) or **Stop** and let them take the trick.
 - **10s and Aces** are the point cards (1 point each). There are 8 points in a deal.
 - The player or team with more points wins the deal. First to the match target wins the match.
+
+## What's new in v2.4
+
+- **Last round info on/off.** The menu (☰) has a new switch, **Show last round info** (**Arată info tura anterioară** in Romanian). Turn it off to play like at a real table: the "Last round: … took N cards · +P pt · cut with …" line under the table, the "… takes the round" message, and the AI players' "Big pot!" reactions after a round are hidden, so you have to remember who took the last round, with what, and how many points it had. It is on by default, so the game plays as before until you turn it off, and the choice is saved on your device. The current round on the table stays fully visible, and the score is still shown when the deal ends.
+- **AI unchanged.** The AI players play exactly as in v2.3, whether the switch is on or off.
+- **Help and About** mention the new switch, in English and Romanian.
 
 ## What's new in v2.3
 
@@ -115,6 +122,6 @@ Made by Val, VA3FOD.
 
 ## Source and rights
 
-The source code for this game is not published. This repository contains only the protected v2.3 build (`index.html`, plus the app manifest, service worker and icons that make it installable), the screenshots and this README. All rights reserved.
+The source code for this game is not published. This repository contains only the protected v2.4 build (`index.html`, plus the app manifest, service worker and icons that make it installable), the screenshots and this README. All rights reserved.
 
 Online play uses [PeerJS](https://github.com/peers/peerjs) v1.5.5 (MIT License, © Michelle Bu and Eric Zhang), included unmodified inside the game file.
