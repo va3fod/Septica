@@ -1,9 +1,9 @@
-/* Șeptică service worker (v2.1) — by Val, VA3FOD.
+/* Șeptică service worker (v2.1) — by Val.
    Network-first for the page (so the stable URL always serves the latest version when online),
    cache fallback when offline. Icons/manifest are cache-first. A new build changes CACHE, which
    installs a fresh copy, activates at once and deletes the old cache. */
 'use strict';
-var CACHE = 'septica-v2.4-0e9a21bc09';
+var CACHE = 'septica-v2.5-86c8907b5b';
 var ASSETS = ['./manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 var PAGE_TIMEOUT_MS = 4000;
 

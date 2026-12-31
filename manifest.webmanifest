@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Șeptică",
   "short_name": "Șeptică",
-  "description": "The Romanian card game where 7s cut everything. Play vs the AI offline, or online with friends. By Val, VA3FOD.",
+  "description": "The Romanian card game where 7s cut everything. Play vs the AI offline, or online with friends. By Val.",
   "lang": "en",
   "start_url": "./",
   "scope": "./",
