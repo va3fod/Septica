@@ -1,4 +1,4 @@
-# Șeptică — by Val, VA3FOD
+# Șeptică — by Val
 
 Șeptică is a traditional Romanian trick-taking card game. This is a single-file web version you can play in any browser, on your phone or desktop, including offline — and now **online with friends and family**, each on their own phone.
 
@@ -118,7 +118,7 @@ Online lobby and a game on a phone:
 
 ## Credit
 
-Made by Val, VA3FOD.
+Made by Val.
 
 ## Source and rights
 
